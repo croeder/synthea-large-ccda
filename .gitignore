@@ -1,3 +1,11 @@
 synthea-with-dependencies.jar
 output/
 combined/
+.venv/
+data/
+step1_out/
+step1_out.stderr.log
+__pycache__/
+step1_out*/
+step_1_out*/
+*.stderr.log
